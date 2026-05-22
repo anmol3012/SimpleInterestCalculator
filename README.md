@@ -1,5 +1,17 @@
-Check if age is below 18.
+1. User enters:
+Principal amount
+Interest rate
+Time
 
-Else check if age is between 18 and 59.
+2. Program uses simple interest formula.
+𝑆𝐼=𝑃×𝑅×𝑇/100
+P×R×T
+Where:
+P = Principal
+R = Rate
+T = Time
 
-Otherwise senior citizen.
+Result is displayed.
+Example
+P = 1000, R = 5, T = 2
+SI = 100
